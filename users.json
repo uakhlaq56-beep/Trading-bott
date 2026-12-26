@@ -1,0 +1,9 @@
+[
+  {
+    "id": "u1",
+    "name": "Friend 1",
+    "chat_id": "YOUR_CHAT_ID",
+    "max_risk_pct": 1.0,
+    "enabled": true
+  }
+]
