@@ -17,7 +17,7 @@ jobs:
       - env:
           DRY_RUN: "true"
           RUN_ONCE: "true"
-          EXCHANGE_ID: "binance"
+          EXCHANGE_ID: "kraken"
           SYMBOL: "BTC/USDT"
           TIMEFRAME: "15m"
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
